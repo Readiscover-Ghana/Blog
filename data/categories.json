@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "name": "Cultural Stories",
+    "slug": "cultural-stories",
+    "description": "Explore Ghana's rich cultural heritage and traditions"
+  },
+  {
+    "id": "2",
+    "name": "Historical Insights",
+    "slug": "historical-insights",
+    "description": "Journey through Ghana's fascinating history"
+  },
+  {
+    "id": "3",
+    "name": "Community Stories",
+    "slug": "community-stories",
+    "description": "Real stories from Ghanaian communities"
+  },
+  {
+    "id": "4",
+    "name": "Modern Ghana",
+    "slug": "modern-ghana",
+    "description": "Contemporary life and innovation in Ghana"
+  }
+]
